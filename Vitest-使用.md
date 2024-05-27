@@ -39,3 +39,7 @@ test("adds 1 + 2 to equal 3", () => {
 pnpm test
 ```
 
+# 拓展
+
+vitest 和 jest 一样有对应的[VSCode拓展](https://marketplace.visualstudio.com/items?itemName=vitest.explorer)方便运行测试，查看测试运行情况
+
