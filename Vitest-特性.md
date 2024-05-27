@@ -1,0 +1,13 @@
+- vite 的配置同样适用
+- 支持监听模式
+- 支持 ES Module、TypeScript、JSX、PostCSS
+- 多线程运行
+- 筛选并局部运行测试
+- 同步运行测试
+- 支持像 jest 一样的快照功能
+- 兼容 chai 和 jest 的 api
+- 像 jest 一样 mock，另外可以 mock dom 和 bom api，但要下载 happy-dom 和 jsdom 进行配置
+- 查看覆盖率
+- 在源码中运行测试
+- 测试比较性能
+- 验证类型是否正确
