@@ -22,6 +22,19 @@ it("显示弹窗后查找所有视频", async () => {
 });
 ```
 
+# 原理
+
+vi.mock 默认在所有模块 import 前执行，即提升到顶部执行，所有回调执行时正常情况下无法获取当前测试作用域下的任何变量，所以使用 vi.hoisted 将回调需要的变量也提升到顶部
+
+相当于
+```ts
+const fetchAllVideo = vi.fn();
+vi.mock("~/utils/api/video", () => ({
+   fetchAllVideo,
+}));
+const { fetchAllVideo } = import("~/utils/api/video")
+```
+
 # 参考
 
 - https://vitest.dev/api/vi.html#vi-mock
